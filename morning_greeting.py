@@ -15,4 +15,3 @@ TEXT = 'Привет!'
 
 def handle():
     Message.simple_message(TEXT, NotificationTransport.desktop())
-
